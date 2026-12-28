@@ -1,185 +1,135 @@
 <!-- =========================================================================
-  EleazarL/EleazarL - GitHub Profile README (100% Pure GitHub-Safe HTML + SVG)
+  EleazarL/EleazarL - GitHub Profile README (100% GitHub-Safe HTML)
   ========================================================================= -->
 
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="EleazarL - Ingeniero en Sistemas Computacionales · IA Full y Automatizaciones" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=180&section=header&text=EleazarL&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Ingeniero%20en%20Sistemas%20Computacionales&descSize=18&descAlignY=63&descColor=CBD5E1" width="100%" alt="EleazarL - Ingeniero en Sistemas Computacionales" />
 </div>
 
 <div align="center">
   <a href="https://github.com/EleazarL">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=46&lines=Ingeniero+en+Sistemas+Computacionales;Arquitecto+de+Agentes+IA+%26+Automatizaciones;Pipelines+de+Voz+a+Texto+(STT+%2F+TTS);APIs+Robustas+%2B+Control+de+Versiones+%2B+CI%2FCD" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=44&lines=Soporte+TI+%C2%B7+Programaci%C3%B3n+%C2%B7+Automatizaci%C3%B3n;Desarrollo+de+APIs+%26+Integraci%C3%B3n+de+Sistemas;Control+de+Versiones+%2B+Infraestructura+%2B+Flujos+de+Trabajo" alt="Typing Animation" />
   </a>
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=EleazarL&color=0891B2&style=for-the-badge&label=VISITAS+AL+PERFIL" alt="Visitas al perfil" />
-  <img src="https://img.shields.io/badge/Enfoque-IA_Full_%26_Automatización-8B5CF6?style=for-the-badge" alt="IA Full y Automatización" />
-  <img src="https://img.shields.io/badge/Sistemas-APIs_%26_Voz_a_Texto-EC4899?style=for-the-badge" alt="APIs y Voz a Texto" />
-  <img src="https://img.shields.io/badge/Estado-Construyendo_Soluciones-10B981?style=for-the-badge" alt="Construyendo Soluciones" />
+  <img src="https://komarev.com/ghpvc/?username=EleazarL&color=0EA5E9&style=for-the-badge&label=VISITAS" alt="Visitas al perfil" />
+  <img src="https://img.shields.io/badge/Soporte_TI-0F766E?style=for-the-badge" alt="Soporte TI" />
+  <img src="https://img.shields.io/badge/Programación-2563EB?style=for-the-badge" alt="Programación" />
+  <img src="https://img.shields.io/badge/Automatización-7C3AED?style=for-the-badge" alt="Automatización" />
 </div>
 
-<br/>
+<br />
+<hr />
 
-<div align="center">
-  <img src="./assets/neon-divider.svg" alt="Separador animado" width="100%" />
-</div>
-
-<h2>⚡ Sobre Mí &amp; Perfil Técnico</h2>
+<h2>👨‍💻 Sobre Mí</h2>
 
 <table>
-  <thead>
-    <tr>
-      <th align="left" width="52%">👨‍💻 Ingeniería, IA &amp; Automatización</th>
-      <th align="left" width="48%">🧬 Especificación de Sistema</th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
-      <td valign="top">
+      <td width="55%" valign="top">
         <p>
-          Soy <strong>Ingeniero en Sistemas Computacionales</strong> apasionado por diseñar software que piensa, escucha y ejecuta tareas de forma autónoma.
+          Soy <strong>Ingeniero en Sistemas Computacionales</strong> enfocado en resolver problemas técnicos, desarrollar software práctico y automatizar procesos repetitivos.
         </p>
         <ul>
-          <li>🤖 <strong>Agentes de IA:</strong> Diseño de flujos inteligentes con LLMs, Tool Calling, memoria contextual y arquitectura RAG.</li>
-          <li>🎙️ <strong>Voz a Texto (STT / TTS):</strong> Integración de pipelines de transcripción, procesamiento de audio y asistentes por voz.</li>
-          <li>⚡ <strong>Automatizaciones Full:</strong> Conexión entre servicios, bots, webhooks, scraping y optimización de procesos repetitivos.</li>
-          <li>🔌 <strong>APIs &amp; Control de Versiones:</strong> Desarrollo de servicios REST/GraphQL, buenas prácticas con Git, GitHub y flujos CI/CD.</li>
+          <li>🖥️ <strong>Soporte TI:</strong> Diagnóstico, mantenimiento, soporte a usuarios y administración de entornos Windows y Linux.</li>
+          <li>💻 <strong>Programación:</strong> Desarrollo de scripts, backend, APIs e integración con bases de datos.</li>
+          <li>⚡ <strong>Automatización:</strong> Conexión entre plataformas, webhooks, flujos de trabajo y tareas programadas.</li>
+          <li>🔀 <strong>Control de Versiones:</strong> Trabajo ordenado con Git, GitHub, contenedores y flujos CI/CD.</li>
         </ul>
       </td>
-      <td valign="top">
+      <td width="45%" valign="top">
 <pre><code>{
-  "developer": "EleazarL",
-  "degree": "Ingeniería en Sistemas Computacionales",
-  "core_focus": [
-    "Inteligencia Artificial Full",
-    "Automatización End-to-End",
-    "Programación &amp; Arquitectura"
+  "usuario": "EleazarL",
+  "carrera": "Ing. en Sistemas Computacionales",
+  "roles": [
+    "Soporte TI",
+    "Programador",
+    "Automatización"
   ],
-  "specialties": {
-    "ai_agents": ["LLMs", "Tool Calling", "RAG"],
-    "voice_ai": ["Speech-to-Text", "TTS", "Audio"],
-    "backend_apis": ["REST", "Webhooks", "FastAPI"],
-    "vcs_devops": ["Git", "GitHub Actions", "Docker"]
-  },
-  "mindset": "Automatiza lo repetitivo, escala lo inteligente."
+  "enfoque": [
+    "Resolución de incidencias",
+    "Integración de APIs y sistemas",
+    "Optimización de procesos"
+  ]
 }</code></pre>
       </td>
     </tr>
   </tbody>
 </table>
 
-<br/>
+<br />
+<hr />
 
-<h2>🔄 Arquitectura &amp; Flujo End-to-End</h2>
-
-<div align="center">
-  <img src="./assets/ai-pipeline.svg" alt="Pipeline animado: Voz a Texto, Agentes IA, APIs y Automatización" width="100%" />
-</div>
-
-<br/>
-
-<h2>🚀 Áreas de Especialización</h2>
+<h2>🧩 Áreas de Trabajo</h2>
 
 <table>
   <tbody>
     <tr>
       <td width="50%" valign="top">
-        <h3>🤖 Agentes de IA &amp; Sistemas LLM</h3>
-        <p>
-          Construcción de agentes capaces de razonar, consultar conocimiento propio y ejecutar acciones reales mediante herramientas externas.
-        </p>
+        <h3>🖥️ Soporte TI &amp; Sistemas</h3>
         <ul>
-          <li>Orquestación multi-agente y flujos autónomos</li>
-          <li>Sistemas <strong>RAG</strong> con bases vectoriales y embeddings</li>
-          <li>Integración con modelos OpenAI, Gemini, Anthropic y Hugging Face</li>
-          <li>Prompt engineering estructurado y salidas deterministas (JSON)</li>
+          <li>Diagnóstico y solución de fallas de hardware y software</li>
+          <li>Instalación, configuración y mantenimiento preventivo</li>
+          <li>Soporte y administración en entornos Windows y Linux</li>
+          <li>Redes básicas, respaldos y atención técnica a usuarios</li>
         </ul>
       </td>
       <td width="50%" valign="top">
-        <h3>🎙️ Voz a Texto &amp; Audio Inteligente</h3>
-        <p>
-          Implementación de interfaces conversacionales y pipelines de audio para transformar voz humana en acciones automatizadas.
-        </p>
+        <h3>💻 Programación &amp; APIs</h3>
         <ul>
-          <li>Transcripción automática de audio y llamadas (<strong>STT / Whisper</strong>)</li>
-          <li>Síntesis de voz natural (<strong>TTS / ElevenLabs</strong>)</li>
-          <li>Extracción de intención y resumen inteligente desde audio</li>
-          <li>Asistentes de voz conectados a APIs y flujos en tiempo real</li>
+          <li>Desarrollo de scripts y servicios backend en Python y Node.js</li>
+          <li>Diseño y consumo de APIs REST, GraphQL y webhooks</li>
+          <li>Gestión y consultas en bases de datos SQL y NoSQL</li>
+          <li>Código limpio, estructurado y fácil de mantener</li>
         </ul>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3>⚡ Automatizaciones &amp; Orquestación</h3>
-        <p>
-          Eliminación de trabajo manual conectando plataformas, disparadores de eventos y scripts de alta confiabilidad.
-        </p>
+        <h3>⚡ Automatización</h3>
         <ul>
-          <li>Flujos complejos en <strong>n8n</strong>, <strong>Make</strong> y <strong>Zapier</strong></li>
-          <li>Bots, tareas programadas (cron) y procesamiento en lote</li>
-          <li>Webhooks bidireccionales y sincronización entre CRM / DBs</li>
-          <li>Automatización en Python, Node.js y Bash</li>
+          <li>Diseño de flujos automatizados en n8n, Make y Zapier</li>
+          <li>Sincronización de datos entre aplicaciones, CRMs y DBs</li>
+          <li>Tareas programadas (cron) y scripts en Python / Bash</li>
+          <li>Reducción de procesos manuales y tiempos operativos</li>
         </ul>
       </td>
       <td width="50%" valign="top">
-        <h3>🔌 APIs, Control de Versiones &amp; Sistemas</h3>
-        <p>
-          Base sólida en ingeniería de software, trazabilidad de código y despliegue reproducible.
-        </p>
+        <h3>🔀 Control de Versiones &amp; Ops</h3>
         <ul>
-          <li>Diseño y consumo de <strong>APIs REST</strong>, <strong>GraphQL</strong> y OpenAPI</li>
-          <li>Control de versiones avanzado con <strong>Git</strong>, <strong>GitHub</strong> y <strong>GitLab</strong></li>
-          <li>Pipelines <strong>CI/CD</strong> con GitHub Actions y contenedores Docker</li>
-          <li>Bases de datos SQL / NoSQL, caching con Redis y Linux</li>
+          <li>Flujos de ramas, commits y repositorios con Git y GitHub</li>
+          <li>Automatización de pruebas y despliegues con GitHub Actions</li>
+          <li>Entornos reproducibles y servicios en Docker</li>
+          <li>Documentación y pruebas de APIs con Postman y Swagger</li>
         </ul>
       </td>
     </tr>
   </tbody>
 </table>
 
-<br/>
+<br />
+<hr />
 
-<div align="center">
-  <img src="./assets/neon-divider.svg" alt="Separador animado" width="100%" />
-</div>
-
-<h2>🛠️ Stack Tecnológico &amp; Ecosistema</h2>
-
-<div align="center">
-  <p><strong>Core de Programación, APIs, Control de Versiones e Infraestructura</strong></p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,typescript,javascript,nodejs,fastapi,docker,git,github,ghactions,gitlab,linux,bash,postgres,mongodb,redis,postman,graphql,vscode&perline=9" alt="Stack Tecnológico" />
-  </a>
-</div>
-
-<br/>
+<h2>🛠️ Herramientas &amp; Tecnologías</h2>
 
 <table>
   <thead>
     <tr>
-      <th align="left" width="28%">Categoría</th>
-      <th align="left" width="72%">Tecnologías &amp; Herramientas</th>
+      <th align="left" width="26%">Categoría</th>
+      <th align="left" width="74%">Herramientas</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>🧠 IA, Agentes &amp; Modelos</strong></td>
+      <td><strong>💻 Lenguajes &amp; Backend</strong></td>
       <td>
-        <img src="https://img.shields.io/badge/Agentes_IA-Autonomous_Systems-8B5CF6?style=for-the-badge" alt="Agentes IA" />
-        <img src="https://img.shields.io/badge/Google_Gemini-886FBF?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-        <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
-        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-        <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-        <img src="https://img.shields.io/badge/RAG_%26_Embeddings-Vector_Search-6366F1?style=for-the-badge" alt="RAG" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>🎙️ Voz a Texto &amp; Audio</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Voz_a_Texto-Whisper_%2F_STT-EC4899?style=for-the-badge" alt="Voz a Texto STT" />
-        <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs" />
-        <img src="https://img.shields.io/badge/Voice_Agents-Real--Time_Audio-DB2777?style=for-the-badge" alt="Voice Agents" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
       </td>
     </tr>
     <tr>
@@ -188,132 +138,70 @@
         <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
         <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make" />
         <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/REST_%26_Webhooks-Event_Driven-0EA5E9?style=for-the-badge" alt="REST y Webhooks" />
+        <img src="https://img.shields.io/badge/REST_%26_Webhooks-0EA5E9?style=for-the-badge" alt="REST y Webhooks" />
         <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
         <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
         <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=173647" alt="Swagger" />
       </td>
     </tr>
     <tr>
-      <td><strong>💻 Lenguajes &amp; Datos</strong></td>
+      <td><strong>🗄️ Bases de Datos</strong></td>
       <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
         <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
       </td>
     </tr>
     <tr>
-      <td><strong>🔀 Control de Versiones &amp; Ops</strong></td>
+      <td><strong>🖥️ Soporte TI, Sistemas &amp; Ops</strong></td>
       <td>
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+        <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge" alt="Windows" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
         <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
         <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
         <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
         <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+        <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code" />
       </td>
     </tr>
   </tbody>
 </table>
 
-<br/>
+<br />
+<hr />
 
-<h2>🧩 Detalles Técnicos (Haz clic para expandir)</h2>
-
-<details>
-  <summary><strong>🧠 ¿Cómo diseño un sistema con Agentes de IA y Voz a Texto?</strong></summary>
-  <br/>
-  <table>
-    <tbody>
-      <tr>
-        <td>
-          <ol>
-            <li><strong>Captura &amp; Transcripción (STT):</strong> Recepción de audio vía webhook o stream, limpieza y transcripción precisa con modelos Speech-to-Text.</li>
-            <li><strong>Comprensión &amp; Memoria:</strong> El agente analiza la intención, consulta contexto histórico o base documental (RAG) y decide qué herramientas invocar.</li>
-            <li><strong>Ejecución vía APIs:</strong> Disparo de acciones en APIs REST, bases de datos o flujos de automatización (n8n / FastAPI).</li>
-            <li><strong>Respuesta Multimodal:</strong> Retorno estructurado en texto, notificación automatizada o audio sintetizado (TTS).</li>
-          </ol>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-</details>
-
-<details>
-  <summary><strong>⚙️ Estándares de Control de Versiones, APIs y Automatización</strong></summary>
-  <br/>
-  <table>
-    <tbody>
-      <tr>
-        <td>
-          <ul>
-            <li><strong>Control de Versiones:</strong> Uso disciplinado de ramas (<kbd>main</kbd>, <kbd>develop</kbd>, <kbd>feature/*</kbd>), commits semánticos y Pull Requests revisados.</li>
-            <li><strong>APIs Seguras:</strong> Validación estricta de esquemas, autenticación por tokens/API keys, manejo de reintentos y logs estructurados.</li>
-            <li><strong>CI/CD &amp; Contenedores:</strong> Automatización de pruebas, linting y despliegue reproducible con GitHub Actions y Docker.</li>
-          </ul>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-</details>
-
-<details>
-  <summary><strong>🤝 ¿En qué proyectos me interesa colaborar?</strong></summary>
-  <br/>
-  <table>
-    <tbody>
-      <tr>
-        <td>
-          <ul>
-            <li>Sistemas de <strong>Agentes IA</strong> conectados a herramientas reales y bases de conocimiento.</li>
-            <li>Soluciones de <strong>Voz a Texto</strong>, asistentes telefónicos/audio y automatización de atención.</li>
-            <li>Arquitecturas de <strong>automatización empresarial</strong>, integración de APIs y pipelines de datos.</li>
-            <li>Herramientas Open Source para productividad de desarrolladores e ingeniería de sistemas.</li>
-          </ul>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-</details>
-
-<br/>
-
-<h2>📊 Actividad &amp; Métricas en GitHub</h2>
+<h2>📊 Actividad en GitHub</h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=EleazarL&theme=tokyonight&hide_border=true&ring=38BDF8&fire=F472B6&currStreakLabel=34D399" alt="GitHub Streak Stats de EleazarL" />
+  <img src="https://streak-stats.demolab.com/?user=EleazarL&theme=tokyonight&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=34D399" alt="GitHub Streak Stats de EleazarL" />
 </div>
 
-<br/>
+<br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=EleazarL&theme=tokyo-night&hide_border=true&area=true&bg_color=0B0F19&color=94A3B8&line=38BDF8&point=A78BFA&area_color=1E1B4B&custom_title=Gr%C3%A1fica%20de%20Actividad%20-%20EleazarL" alt="Gráfica de Actividad de EleazarL" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=EleazarL&theme=tokyo-night&hide_border=true&area=true&bg_color=0B0F19&color=94A3B8&line=38BDF8&point=38BDF8&area_color=1E293B&custom_title=Actividad%20de%20Contribuciones" alt="Gráfica de Actividad de EleazarL" width="100%" />
 </div>
 
-<br/>
+<br />
+<hr />
 
-<h2>📬 Conectemos</h2>
+<h2>📬 Contacto</h2>
 
 <div align="center">
   <a href="https://github.com/EleazarL">
     <img src="https://img.shields.io/badge/GitHub-EleazarL-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub EleazarL" />
   </a>
   <a href="mailto:tu-correo@ejemplo.com">
-    <img src="https://img.shields.io/badge/Email-Contacto_Directo-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contacto-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
 </div>
 
-<br/>
+<br />
 
 <div align="center">
-  <img src="./assets/footer-wave.svg" alt="Footer animado EleazarL" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=90&section=footer" width="100%" alt="Footer EleazarL" />
 </div>
